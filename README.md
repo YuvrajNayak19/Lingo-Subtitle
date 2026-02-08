@@ -42,7 +42,7 @@ The UI was prototyped using **Mocha** to move fast during the hackathon and focu
 ---
 
 ## 🎥 Demo Video
-📺 **Demo:** 
+📺 **Demo:** https://www.canva.com/design/DAHAuCkKjDM/WlmPuw9ptLHOK4VHY5xMCQ/edit?utm_content=DAHAuCkKjDM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 The demo video walks through:
 - The problem
